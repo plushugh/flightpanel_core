@@ -9044,7 +9044,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0138cd23-7bb8-4392-93ac-ccc435268d0f")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR011"
 			(at 302.26 387.35 0)
 			(hide yes)
 			(show_name no)
@@ -9104,7 +9104,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR045")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -9122,7 +9122,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04005abf-b751-4424-8fc1-3fa0f1606c86")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR04"
 			(at 259.08 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -9182,7 +9182,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR073")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -9200,7 +9200,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05118e83-3e40-4c10-b8c6-404fab9db467")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR03"
 			(at 259.08 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9260,7 +9260,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR090")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -9278,7 +9278,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05d98cee-1ea8-4b81-8aaf-8f2a62e10eb7")
-		(property "Reference" "J14"
+		(property "Reference" "J7"
 			(at 320.04 181.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9300,7 +9300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
+		(property "Footprint" ""
 			(at 317.5 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9369,7 +9369,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J14")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -9387,7 +9387,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ffeffd4-f24e-4e49-be56-01b01cb48535")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR034"
 			(at 445.77 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -9447,7 +9447,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR0104")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -9465,7 +9465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19f9b864-1193-4751-a701-630a086bfdfa")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR012"
 			(at 307.34 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -9525,7 +9525,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR0101")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9543,7 +9543,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1bc31fec-24db-43be-9e3e-200ce899ad02")
-		(property "Reference" "C49"
+		(property "Reference" "C15"
 			(at 388.62 295.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9565,7 +9565,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -9598,6 +9598,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4ba7e0cb-4d56-4c4e-b624-7f94f004ae01")
 		)
@@ -9607,7 +9618,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C49")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -9625,7 +9636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d2716b7-c353-4c01-a7c2-51929192e5c8")
-		(property "Reference" "J11"
+		(property "Reference" "J1"
 			(at 250.19 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9647,7 +9658,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
+		(property "Footprint" ""
 			(at 247.65 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9752,7 +9763,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J11")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -9770,7 +9781,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ecb43b4-c94b-4a26-afce-97d06aa1453a")
-		(property "Reference" "C50"
+		(property "Reference" "C16"
 			(at 388.62 304.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9792,7 +9803,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -9825,6 +9836,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7e01f967-4704-4e9d-bec0-0a15134b0e81")
 		)
@@ -9834,7 +9856,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C50")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -9851,7 +9873,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "213c31c6-b8a6-4bf3-a5b1-df35c5afbc50")
-		(property "Reference" "R31"
+		(property "Reference" "R11"
 			(at 381 243.332 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9871,7 +9893,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -9904,6 +9926,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 241.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "69137dfa-970d-417b-9483-11e5cf4094b8")
 		)
@@ -9913,7 +9946,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R31")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -9931,7 +9964,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "224e61f4-4cdc-44a5-abb7-906ddee21e47")
-		(property "Reference" "J10"
+		(property "Reference" "J9"
 			(at 372.11 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9942,7 +9975,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x14"
+		(property "Value" "SINK"
 			(at 372.11 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9953,7 +9986,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x13_P2.54mm_Vertical"
+		(property "Footprint" ""
 			(at 369.57 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10031,7 +10064,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J10")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -10049,7 +10082,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2373e630-98a0-4ba7-a9ac-afc12f4ceaf5")
-		(property "Reference" "J17"
+		(property "Reference" "J12"
 			(at 453.39 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10071,7 +10104,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x13_P2.54mm_Vertical"
+		(property "Footprint" ""
 			(at 450.85 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -10146,7 +10179,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J17")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -10165,7 +10198,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "27990a48-bd48-4597-91f5-39626adb7eab")
-		(property "Reference" "R14"
+		(property "Reference" "R5"
 			(at 297.18 374.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10185,7 +10218,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 297.18 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -10218,6 +10251,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 297.18 379.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "161015f5-6542-4b13-8339-ca7e496a5bb0")
 		)
@@ -10227,7 +10271,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R14")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -10244,7 +10288,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c0470c0-8e71-4e5a-87f8-a4c376716ece")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR031"
 			(at 386.08 314.96 0)
 			(hide yes)
 			(show_name no)
@@ -10304,7 +10348,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR083")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -10321,7 +10365,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e2934b4-b9b1-4079-9220-882a0fa57655")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR08"
 			(at 285.75 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -10381,7 +10425,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR087")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -10398,7 +10442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f2a5f13-d39e-4ec6-8b05-9640850f8b94")
-		(property "Reference" "R44"
+		(property "Reference" "R4"
 			(at 280.67 203.962 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10418,7 +10462,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 280.67 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -10451,6 +10495,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 280.67 201.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "75fd13cf-e42c-4cf7-9f86-4d74d2feaefd")
 		)
@@ -10460,7 +10515,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R44")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -10478,7 +10533,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f7ded90-3c42-478b-ab97-cb0ab509d4f6")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR020"
 			(at 375.92 406.4 0)
 			(hide yes)
 			(show_name no)
@@ -10538,7 +10593,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR064")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -10556,7 +10611,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "303fa5f7-fd41-40c5-ae72-0ad14e18306d")
-		(property "Reference" "C55"
+		(property "Reference" "C3"
 			(at 288.29 194.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10578,7 +10633,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 285.75 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -10611,6 +10666,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 285.75 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "64114aaa-adf2-4c55-a093-248aa183de4f")
 		)
@@ -10620,7 +10686,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C55")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -10637,7 +10703,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "342e63f9-6c5d-400a-966f-7be97b35a49f")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR024"
 			(at 386.08 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -10697,7 +10763,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR076")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -10714,7 +10780,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3dc70254-ab7c-435b-9bbc-7bc56e561438")
-		(property "Reference" "R29"
+		(property "Reference" "R9"
 			(at 381 225.552 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10734,7 +10800,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -10767,6 +10833,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a5a88cd6-fcfd-4526-b629-bf256a533a6b")
 		)
@@ -10776,7 +10853,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R29")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -10794,7 +10871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "404b7710-d3d9-44ed-b7de-1e3d03ff7acb")
-		(property "Reference" "J9"
+		(property "Reference" "J8"
 			(at 328.93 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10870,7 +10947,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J9")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -10889,7 +10966,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42d4a21a-8d3c-48dc-9613-65a6f8d8ee9a")
-		(property "Reference" "J1"
+		(property "Reference" "J6"
 			(at 292.1 356.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10960,7 +11037,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J1")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -10978,7 +11055,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "438b7eb3-166b-4460-92fd-af941d365295")
-		(property "Reference" "C44"
+		(property "Reference" "C10"
 			(at 388.62 251.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11000,7 +11077,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -11033,6 +11110,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b65abcd4-252e-4b0a-8876-3c60d5ff0be1")
 		)
@@ -11042,7 +11130,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C44")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -11060,7 +11148,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4396c08d-c159-46f5-85a5-f41b75b686c9")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR06"
 			(at 278.13 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11120,7 +11208,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR092")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -11137,7 +11225,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49df4d2e-8a30-44c8-a3ef-6eb40435717d")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR023"
 			(at 386.08 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -11197,7 +11285,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR075")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -11215,7 +11303,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4d91f242-96af-4703-911f-5a2e52479bbb")
-		(property "Reference" "C56"
+		(property "Reference" "C4"
 			(at 288.29 203.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11237,7 +11325,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 285.75 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -11270,6 +11358,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 285.75 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4c4f3034-e610-43c0-9587-ca869bf5d2d6")
 		)
@@ -11279,7 +11378,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C56")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -11296,7 +11395,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4defbe8e-2d16-4479-9cb7-48e35ce7ed72")
-		(property "Reference" "J2"
+		(property "Reference" "J11"
 			(at 434.34 356.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11367,7 +11466,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J2")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -11385,7 +11484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e121f36-5ec5-466f-ade9-64f80e72ac1e")
-		(property "Reference" "C42"
+		(property "Reference" "C8"
 			(at 388.62 233.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11407,7 +11506,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -11440,6 +11539,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8f9c5368-4308-4469-a63a-462d6f19a562")
 		)
@@ -11449,7 +11559,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C42")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -11467,7 +11577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a09c1ee-96a9-4b42-9672-597545d1ceee")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR05"
 			(at 278.13 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11527,7 +11637,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR093")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -11544,7 +11654,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b0b60ac-d0cf-4a94-b983-3011abd0e8d3")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR025"
 			(at 386.08 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -11604,7 +11714,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR077")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -11622,7 +11732,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c1c95ec-c48b-4961-905e-480c0047f597")
-		(property "Reference" "C48"
+		(property "Reference" "C14"
 			(at 388.62 287.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11644,7 +11754,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -11677,6 +11787,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0d06eac9-c118-4a7b-bab8-4ec72648d5c1")
 		)
@@ -11686,7 +11807,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C48")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -11703,7 +11824,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d150728-503c-4ba1-b0b1-e96b1dbf0ea5")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR029"
 			(at 386.08 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -11763,7 +11884,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR081")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -11781,7 +11902,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5dbb021c-c74e-4230-ba22-ac0e1a499dd0")
-		(property "Reference" "C38"
+		(property "Reference" "C5"
 			(at 378.46 394.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11803,7 +11924,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 375.92 396.24 0)
 			(hide yes)
 			(show_name no)
@@ -11836,6 +11957,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C53987"
+			(at 375.92 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "03188fe8-fbb4-4234-b1ec-e399fe0f6e8e")
 		)
@@ -11845,7 +11977,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C38")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -11863,7 +11995,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61cad69e-4d1c-47f5-a645-f47145e97391")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG02"
 			(at 339.09 360.045 0)
 			(hide yes)
 			(show_name no)
@@ -11923,7 +12055,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#FLG05")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -11941,7 +12073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "687abbb9-eab3-4e55-9415-756856d7be79")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR02"
 			(at 238.76 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -12001,7 +12133,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR0100")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -12018,7 +12150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77580ea6-12da-4173-87e1-57a38218c365")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR028"
 			(at 386.08 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -12078,7 +12210,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR080")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -12096,7 +12228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77c59056-dead-48a2-9612-939ea237149b")
-		(property "Reference" "C15"
+		(property "Reference" "C6"
 			(at 388.62 215.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12118,7 +12250,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -12151,6 +12283,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "425d6093-3d57-476f-9630-772b3316adc7")
 		)
@@ -12160,7 +12303,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C15")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -12178,7 +12321,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77d2e1af-ba2e-4fb3-80f5-124866ad7325")
-		(property "Reference" "C46"
+		(property "Reference" "C12"
 			(at 388.62 269.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12200,7 +12343,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -12233,6 +12376,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57b9f04a-ac26-4d98-b42a-b0a5dcba0fde")
 		)
@@ -12242,7 +12396,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C46")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -12259,7 +12413,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7be6e380-6892-4bbd-a59d-85dbe0915fd0")
-		(property "Reference" "R33"
+		(property "Reference" "R13"
 			(at 381 261.112 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12279,7 +12433,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -12312,6 +12466,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 259.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ecf6ea5-f06c-414a-8f65-2eb4c3c7735d")
 		)
@@ -12321,7 +12486,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R33")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -12338,7 +12503,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f9ab366-f565-4823-94fa-bbcc4b28129d")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR022"
 			(at 386.08 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -12398,7 +12563,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR074")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -12416,7 +12581,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "80f59a26-fbaf-42de-b208-765ee093bd20")
-		(property "Reference" "C53"
+		(property "Reference" "C1"
 			(at 288.29 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12438,7 +12603,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 285.75 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -12471,6 +12636,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 285.75 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2c396488-1d6e-4f04-abb2-266175cf0ac7")
 		)
@@ -12480,7 +12656,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C53")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -12498,7 +12674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82a37ba0-c745-44ae-a1dc-8a3349b62926")
-		(property "Reference" "J16"
+		(property "Reference" "J10"
 			(at 435.61 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12520,7 +12696,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x13_P2.54mm_Vertical"
+		(property "Footprint" ""
 			(at 433.07 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -12595,7 +12771,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J16")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -12612,7 +12788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "841bb641-decc-4d34-9d39-f0ac9c2598ab")
-		(property "Reference" "R34"
+		(property "Reference" "R14"
 			(at 381 270.002 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12632,7 +12808,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -12665,6 +12841,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "710427dd-cddd-49a2-a018-ddc8b5150805")
 		)
@@ -12674,7 +12861,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R34")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -12692,7 +12879,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8658565d-97af-4e9e-a7b6-d64fa23b2ca0")
-		(property "Reference" "D2"
+		(property "Reference" "D1"
 			(at 365.76 356.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12746,6 +12933,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C5158054"
+			(at 365.76 350.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "1b01519a-03d1-4d83-8f83-88a563a44338")
 		)
@@ -12758,7 +12956,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "D2")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -12775,7 +12973,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8809b4e5-dd1f-4df3-8155-4ecc4d3ed7e1")
-		(property "Reference" "R37"
+		(property "Reference" "R17"
 			(at 381 296.672 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12795,7 +12993,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -12828,6 +13026,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 294.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dea88fc2-75b6-457e-b282-7af1b34bf94e")
 		)
@@ -12837,7 +13046,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R37")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -12854,7 +13063,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "885ce47d-de08-4e8a-83cd-f0617bf57d58")
-		(property "Reference" "R38"
+		(property "Reference" "R18"
 			(at 381 305.562 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12874,7 +13083,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -12907,6 +13116,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 303.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "801e4956-25ff-43ba-b3cc-86b9ff2a225e")
 		)
@@ -12916,7 +13136,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R38")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -12933,7 +13153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e0005f9-fb9e-444a-95a9-af18cefa7f46")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 386.08 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -12993,7 +13213,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -13011,7 +13231,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f1fe50b-7f0a-420b-86ff-e0257ee9013d")
-		(property "Reference" "C43"
+		(property "Reference" "C9"
 			(at 388.62 242.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13033,7 +13253,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -13066,6 +13286,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c791e45b-b19f-4f6b-9b82-edb98bb76172")
 		)
@@ -13075,7 +13306,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C43")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -13093,7 +13324,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94b09067-9ab5-4dfb-a2fb-eb4711c0878d")
-		(property "Reference" "R25"
+		(property "Reference" "R6"
 			(at 367.03 387.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13148,6 +13379,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C245987"
+			(at 369.57 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "75eebf89-49b1-45f2-89e2-4d26eeea4418")
 		)
@@ -13157,7 +13399,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R25")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -13175,7 +13417,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95066f23-1f73-40d3-a9ae-3632ac70c5d3")
-		(property "Reference" "C52"
+		(property "Reference" "C18"
 			(at 388.62 322.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13197,7 +13439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -13230,6 +13472,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97810301-d339-4e38-b673-ebc2c894c8c7")
 		)
@@ -13239,7 +13492,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C52")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -13257,7 +13510,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95a4f984-086d-4a7f-8d95-09e110145178")
-		(property "Reference" "J7"
+		(property "Reference" "J4"
 			(at 269.24 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13327,7 +13580,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J7")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -13345,7 +13598,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95d0ab8c-a617-49dc-b917-a5251c2b7c41")
-		(property "Reference" "J13"
+		(property "Reference" "J3"
 			(at 250.19 251.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13367,7 +13620,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x13_P2.54mm_Vertical"
+		(property "Footprint" ""
 			(at 247.65 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -13427,7 +13680,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J13")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -13444,7 +13697,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96038d18-381d-46fa-8eb6-9adf07bbff04")
-		(property "Reference" "R36"
+		(property "Reference" "R16"
 			(at 381 287.782 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13464,7 +13717,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -13497,6 +13750,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 285.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6fa428a1-c729-4c7d-abc2-6c31401d9b4b")
 		)
@@ -13506,7 +13770,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R36")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -13524,7 +13788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96ba3521-94ea-458a-bf9e-29a7c343fe01")
-		(property "Reference" "J12"
+		(property "Reference" "J2"
 			(at 250.19 213.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13546,7 +13810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
+		(property "Footprint" ""
 			(at 247.65 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -13636,7 +13900,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J12")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -13654,7 +13918,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9783f22b-b516-44f4-9e3a-73de97f224b4")
-		(property "Reference" "JP1"
+		(property "Reference" "JP2"
 			(at 372.11 379.7299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13676,7 +13940,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+		(property "Footprint" ""
 			(at 369.57 381 0)
 			(hide yes)
 			(show_name no)
@@ -13718,7 +13982,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "JP1")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -13735,7 +13999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ce32453-defe-4b56-a265-18acd0f1acd2")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR026"
 			(at 386.08 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -13795,7 +14059,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR078")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -13813,7 +14077,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0d18765-488f-4f5c-bf21-e43fa59fa662")
-		(property "Reference" "C47"
+		(property "Reference" "C13"
 			(at 388.62 278.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13835,7 +14099,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -13868,6 +14132,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6f32c6c7-0606-4ede-a58f-fce9bbd442dd")
 		)
@@ -13877,7 +14152,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C47")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -13894,7 +14169,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a240d70f-c5d7-4d8d-8654-8834cd597be5")
-		(property "Reference" "R32"
+		(property "Reference" "R12"
 			(at 381 252.222 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13914,7 +14189,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -13947,6 +14222,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 250.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4f054fe2-14d2-48fc-8cde-db76ccc4ab32")
 		)
@@ -13956,7 +14242,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R32")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -13973,7 +14259,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a35b4d69-11fd-4374-a0db-6f0c573a567f")
-		(property "Reference" "R35"
+		(property "Reference" "R15"
 			(at 381 278.892 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13993,7 +14279,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -14026,6 +14312,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 276.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e9233688-f567-4cab-8cdc-0dae774e41e8")
 		)
@@ -14035,7 +14332,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R35")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -14053,7 +14350,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a47bae85-a2a0-4a8c-883d-3afa14bd3b66")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR01"
 			(at 233.68 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -14113,7 +14410,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR099")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -14130,7 +14427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7af4dbd-24b1-4bb3-bcee-897934e2b691")
-		(property "Reference" "R41"
+		(property "Reference" "R1"
 			(at 280.67 177.292 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14150,7 +14447,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 280.67 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14183,6 +14480,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 280.67 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1ac81975-f7c1-441c-8a07-0d7657875b50")
 		)
@@ -14192,7 +14500,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R41")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -14209,7 +14517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a869f9e2-e1ee-4f26-a5d5-db0a1d18e74d")
-		(property "Reference" "R40"
+		(property "Reference" "R20"
 			(at 381 323.342 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14229,7 +14537,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -14262,6 +14570,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 321.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3735f079-eb37-48a9-bf48-585c6374e43c")
 		)
@@ -14271,7 +14590,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R40")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -14288,7 +14607,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab798c9a-bdaf-4687-ab48-5846e4c2ce44")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR030"
 			(at 386.08 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -14348,7 +14667,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR082")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -14366,7 +14685,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae62fe71-548b-446a-9553-0ca4400d2c46")
-		(property "Reference" "R26"
+		(property "Reference" "R7"
 			(at 367.03 394.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14421,6 +14740,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C245987"
+			(at 369.57 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "67d293c3-88f3-4273-9eb7-e9d18ef85390")
 		)
@@ -14430,7 +14760,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R26")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -14448,7 +14778,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1b7ec9b-8633-489d-a597-19317d0ba4f7")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR017"
 			(at 318.77 361.95 0)
 			(hide yes)
 			(show_name no)
@@ -14508,7 +14838,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR018")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -14526,7 +14856,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b342950a-540f-4602-af64-d51b0193a3bd")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR013"
 			(at 309.88 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -14586,7 +14916,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR0102")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -14604,7 +14934,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b65e3e1a-9087-4030-81f1-9edea458391a")
-		(property "Reference" "JP2"
+		(property "Reference" "JP1"
 			(at 358.14 379.7299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14626,7 +14956,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+		(property "Footprint" ""
 			(at 360.68 381 0)
 			(hide yes)
 			(show_name no)
@@ -14668,7 +14998,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "JP2")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -14685,7 +15015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba4f0380-0466-4a36-bdee-275b00c17dce")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR032"
 			(at 386.08 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -14745,7 +15075,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR084")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -14762,7 +15092,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb1e530a-5165-4d73-94f2-072abed552c7")
-		(property "Reference" "R30"
+		(property "Reference" "R10"
 			(at 381 234.442 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14782,7 +15112,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -14815,6 +15145,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 232.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "700f56e7-ca78-412c-a9ea-deb9cad75e4d")
 		)
@@ -14824,7 +15165,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R30")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -14841,7 +15182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf5bca8f-187f-4e4e-b082-c434b8755f69")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR027"
 			(at 386.08 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -14901,7 +15242,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR079")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -14919,7 +15260,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf9775c2-c240-48ec-89c5-16231ce0777d")
-		(property "Reference" "C41"
+		(property "Reference" "C7"
 			(at 388.62 224.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14941,7 +15282,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -14974,6 +15315,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec12bd0b-ade7-4d11-a0a2-297ee3f7dcb8")
 		)
@@ -14983,7 +15335,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C41")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -15001,7 +15353,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfe32cac-ea00-4fad-a6a6-7794511c757d")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR035"
 			(at 467.36 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -15061,7 +15413,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR0105")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -15079,7 +15431,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c0205f73-adfa-4598-8c65-00b444da4b25")
-		(property "Reference" "C54"
+		(property "Reference" "C2"
 			(at 288.29 185.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15101,7 +15453,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 285.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -15134,6 +15486,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 285.75 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f61728e7-86aa-44fb-beca-398f8c496d58")
 		)
@@ -15143,7 +15506,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C54")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -15161,7 +15524,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0ca5eec-b061-43e7-a43e-c98f884b68da")
-		(property "Reference" "C45"
+		(property "Reference" "C11"
 			(at 388.62 260.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15183,7 +15546,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -15216,6 +15579,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e047d87f-d7d3-4b4a-9ac6-8a4777a603a8")
 		)
@@ -15225,7 +15599,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C45")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -15243,7 +15617,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3dd53a7-2722-4a63-884a-b60861118d88")
-		(property "Reference" "C51"
+		(property "Reference" "C17"
 			(at 388.62 313.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15265,7 +15639,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 386.08 314.96 0)
 			(hide yes)
 			(show_name no)
@@ -15298,6 +15672,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 386.08 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d9d09691-af16-4867-8cbb-f220038f1eb1")
 		)
@@ -15307,7 +15692,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "C51")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -15325,7 +15710,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c53b81a2-3156-4c9a-bb54-f2e5e05e0556")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR018"
 			(at 361.95 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15385,7 +15770,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR096")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -15402,7 +15787,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c700307d-160b-4756-9d53-cf57f79100ff")
-		(property "Reference" "R4"
+		(property "Reference" "R8"
 			(at 381 216.662 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15422,7 +15807,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -15455,6 +15840,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 214.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9672b2e5-d5fa-419b-b9fc-be8773497b29")
 		)
@@ -15464,7 +15860,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R4")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -15482,7 +15878,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d47e75a1-5874-43a4-a527-c469507672a6")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR016"
 			(at 318.77 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -15542,7 +15938,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR095")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -15560,7 +15956,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5271d1c-75fa-409a-85d8-10d13a903cb8")
-		(property "Reference" "J8"
+		(property "Reference" "J5"
 			(at 288.29 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15630,7 +16026,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J8")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -15647,7 +16043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d9d2d56a-5398-4a4d-b9e6-7271bf2952e8")
-		(property "Reference" "R39"
+		(property "Reference" "R19"
 			(at 381 314.452 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15667,7 +16063,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 381 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -15700,6 +16096,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 381 312.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "01ed30e2-2f68-48a6-8a4b-e14c74b4b0a8")
 		)
@@ -15709,7 +16116,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R39")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -15727,7 +16134,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e79064f7-032f-4d16-9a39-91d00fb208ea")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR019"
 			(at 372.11 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -15788,7 +16195,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR062")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -15805,7 +16212,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecabfb59-f695-440c-9cc3-b3fa7bdfae7f")
-		(property "Reference" "R43"
+		(property "Reference" "R3"
 			(at 280.67 195.072 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15825,7 +16232,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 280.67 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -15858,6 +16265,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 280.67 193.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c30b82b2-8c77-458f-9f29-be172ed180a4")
 		)
@@ -15867,7 +16285,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R43")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -15884,7 +16302,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee2f5efe-7742-474f-a7fc-29f7280e5c52")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR09"
 			(at 285.75 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -15944,7 +16362,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR088")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -15962,7 +16380,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f073cd3d-a15d-49a4-9eba-e7a6c6cbdbd0")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR014"
 			(at 314.96 386.08 0)
 			(hide yes)
 			(show_name no)
@@ -16022,7 +16440,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR026")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -16039,7 +16457,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1e3b593-bbc6-4001-8188-04caccb63648")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR010"
 			(at 285.75 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -16099,7 +16517,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR089")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -16117,7 +16535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f736e819-150a-446b-a7c6-3389b150efd0")
-		(property "Reference" "J15"
+		(property "Reference" "J13"
 			(at 474.98 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16139,7 +16557,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x13_P2.54mm_Vertical"
+		(property "Footprint" ""
 			(at 472.44 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -16214,7 +16632,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J15")
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -16231,7 +16649,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7e0efaf-ea45-4d3d-9fd3-aa3385bdca18")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR07"
 			(at 285.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -16291,7 +16709,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR086")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -16308,7 +16726,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7fcbc38-b083-419e-b5a5-a1d7325646e0")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR033"
 			(at 386.08 332.74 0)
 			(hide yes)
 			(show_name no)
@@ -16368,7 +16786,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR085")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -16385,7 +16803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f96761d1-945e-44fc-8f2f-3fb8f7734f58")
-		(property "Reference" "R42"
+		(property "Reference" "R2"
 			(at 280.67 186.182 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16405,7 +16823,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 280.67 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -16438,6 +16856,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 280.67 184.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dbb0ef23-cc6a-4241-a78c-2002b79fb6ac")
 		)
@@ -16447,7 +16876,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R42")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -16465,7 +16894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa5d3083-6a14-4034-a12b-5555e3d7a8d9")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR015"
 			(at 318.77 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -16525,7 +16954,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR094")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -16543,7 +16972,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "faa4e284-f5e7-4f14-b4b7-3702f8b9db62")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 328.93 360.045 0)
 			(hide yes)
 			(show_name no)
@@ -16603,7 +17032,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)

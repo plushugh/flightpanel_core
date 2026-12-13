@@ -1302,7 +1302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cba1c37-08e0-4b8e-876f-00a6d79f72dc")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR0108"
 			(at 71.12 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1362,7 +1362,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/899b03ec-8e6f-430b-8e55-454e418cfca4"
-					(reference "#PWR065")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -1380,7 +1380,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9424ac23-235b-4817-9419-7d59470cc431")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR0106"
 			(at 59.69 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -1440,7 +1440,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/899b03ec-8e6f-430b-8e55-454e418cfca4"
-					(reference "#PWR070")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -1458,7 +1458,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cafea9f0-3cf1-493b-8712-031af0e34461")
-		(property "Reference" "C39"
+		(property "Reference" "C55"
 			(at 57.15 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1480,7 +1480,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 59.69 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -1513,6 +1513,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 59.69 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "01e4b87e-cbeb-4b44-a27f-5897ba5fbcee")
 		)
@@ -1522,7 +1533,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/899b03ec-8e6f-430b-8e55-454e418cfca4"
-					(reference "C39")
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -1540,7 +1551,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e19fe7b7-6faf-41fd-9fc8-f93a94bc92da")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR0107"
 			(at 71.12 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -1600,7 +1611,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/899b03ec-8e6f-430b-8e55-454e418cfca4"
-					(reference "#PWR066")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -1664,6 +1675,17 @@
 		)
 		(property "Description" "7-Channel Low Side Driver, CMOS Improvement of Darlington Array, 30V, TSSOP-16"
 			(at 71.374 93.218 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2149827"
+			(at 71.12 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

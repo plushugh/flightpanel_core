@@ -2125,7 +2125,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b9d71d5-1098-40b8-8f31-eb41aec6f1ff")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR057"
 			(at 118.11 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -2185,7 +2185,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "#PWR056")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -2203,7 +2203,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d3e3c38-4636-45a7-98ef-acf88928f287")
-		(property "Reference" "R10"
+		(property "Reference" "R28"
 			(at 64.262 37.846 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2213,7 +2213,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "5k1"
 			(at 68.58 37.846 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2256,6 +2256,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25905"
+			(at 67.31 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3b0ae50c-b0c0-4ee2-b53d-4f5464b24f15")
 		)
@@ -2265,7 +2276,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "R10")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -2283,7 +2294,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e8c2944-dbcd-4c6c-8c26-7468919ea9f3")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR056"
 			(at 99.06 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -2343,7 +2354,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "#PWR041")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -2361,7 +2372,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70608fa1-a3ee-4b49-aa61-8b05cac03ea3")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR054"
 			(at 35.56 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2421,7 +2432,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "#PWR040")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -2439,7 +2450,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a0b79d6-45dd-4c09-843a-b792f0ac61f7")
-		(property "Reference" "R23"
+		(property "Reference" "R29"
 			(at 115.57 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2494,6 +2505,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 118.11 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cdaf26bd-b27d-4e7d-9516-a1d8d376c9da")
 		)
@@ -2503,7 +2525,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "R23")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -2521,7 +2543,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "905a6f31-5a70-4861-96b4-66c6b3a44827")
-		(property "Reference" "#FLG07"
+		(property "Reference" "#FLG04"
 			(at 80.01 26.035 0)
 			(hide yes)
 			(show_name no)
@@ -2581,7 +2603,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "#FLG07")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -2599,7 +2621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "927f9c92-360d-453a-b4ab-37a656c641c7")
-		(property "Reference" "J3"
+		(property "Reference" "J14"
 			(at 35.56 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2619,7 +2641,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 39.37 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -2642,6 +2664,17 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 35.56 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2765186"
 			(at 35.56 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -2706,7 +2739,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "J3")
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -2723,7 +2756,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a56f03c2-f932-4370-9658-294123f26c2b")
-		(property "Reference" "R11"
+		(property "Reference" "R27"
 			(at 64.516 30.988 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2733,7 +2766,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "5k1"
 			(at 68.58 30.988 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2776,6 +2809,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25905"
+			(at 67.31 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cd592f7c-62f7-4aa9-b26b-3b3185f379c2")
 		)
@@ -2785,7 +2829,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "R11")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -2803,7 +2847,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd078d3f-a085-4cae-ab71-c3971532a2ba")
-		(property "Reference" "R24"
+		(property "Reference" "R30"
 			(at 120.65 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2858,6 +2902,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25756"
+			(at 118.11 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4f477799-4f2a-4084-bc13-8a6b9c06fe0d")
 		)
@@ -2867,7 +2922,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "R24")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -2884,7 +2939,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7a89a51-2ab9-410d-ab1c-7dfd96311ab6")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR055"
 			(at 72.39 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -2944,7 +2999,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "#PWR039")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -2962,7 +3017,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8d8c65a-d6e2-48d6-8840-588fb800eff8")
-		(property "Reference" "U4"
+		(property "Reference" "U2"
 			(at 86.7411 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3020,6 +3075,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7519"
+			(at 85.09 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "2ab17884-91a4-4c03-9927-76b536314964")
 		)
@@ -3041,7 +3107,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/131802f3-e30a-4af4-9070-d1574ad2fc1c"
-					(reference "U4")
+					(reference "U2")
 					(unit 1)
 				)
 			)
