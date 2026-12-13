@@ -4823,7 +4823,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 285.75) (xy 106.68 285.75)
+			(xy 115.57 285.75) (xy 106.68 285.75)
 		)
 		(stroke
 			(width 0)
@@ -5483,7 +5483,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 283.21) (xy 106.68 283.21)
+			(xy 115.57 283.21) (xy 106.68 283.21)
 		)
 		(stroke
 			(width 0)
@@ -5906,9 +5906,9 @@
 		)
 		(uuid "3b7a4e5e-b20e-4eb3-bcff-8310c4ea6690")
 	)
-	(hierarchical_label "U_P4_7"
-		(shape bidirectional)
-		(at 110.49 285.75 0)
+	(hierarchical_label "~{LED_CAN}"
+		(shape output)
+		(at 115.57 285.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6137,9 +6137,9 @@
 		)
 		(uuid "8e333fac-eeaa-47a7-9a7f-9d189e88b954")
 	)
-	(hierarchical_label "U_P4_6"
-		(shape bidirectional)
-		(at 110.49 283.21 0)
+	(hierarchical_label "~{LED_STATUS}"
+		(shape output)
+		(at 115.57 283.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
