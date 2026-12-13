@@ -1,0 +1,43 @@
+# --- KiCad backups, autosaves, locks ---
+*-backups/
+*.bak
+*.bck
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+\#auto_saved_files#
+~*.lck
+*.lck
+
+# --- Per-user / cache state (rebuilt by KiCad) ---
+*.kicad_prl
+fp-info-cache
+*.cache
+
+# --- Generated intermediates ---
+*.net
+*.rpt
+*.dsn
+*.ses
+*.raw
+erc*.json
+drc*.json
+
+# --- Fabrication outputs (attach to releases instead of committing) ---
+production/
+fab/
+gerbers/
+*.gbr
+*.gbrjob
+*.drl
+*-job.gbrjob
+*.pos
+
+# --- Editors / OS ---
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
