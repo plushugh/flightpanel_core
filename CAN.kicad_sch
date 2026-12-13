@@ -161,6 +161,147 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Interface_CAN_LIN:TJA1051T-3"
 			(pin_names
 				(offset 1.016)
@@ -804,22 +945,16 @@
 		)
 	)
 	(junction
-		(at 91.44 43.18)
+		(at 38.1 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "26dc55ea-899b-4df0-826c-f03b8a390cd5")
+		(uuid "2a60eeb4-280d-4cc7-835b-8a8de2f35412")
 	)
 	(junction
 		(at 60.96 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e447e84-41bc-43f6-8a60-978f53e70ebd")
-	)
-	(junction
-		(at 82.55 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3fa9a701-6583-4cd0-8661-e5e2c5aee631")
 	)
 	(junction
 		(at 26.67 48.26)
@@ -829,23 +964,23 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 48.26) (xy 82.55 54.61)
+			(xy 38.1 74.93) (xy 45.72 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0b451e7c-d993-4a23-9aec-896a7e6925de")
+		(uuid "086dad55-bb11-49cc-bd71-c9f9835d0dda")
 	)
 	(wire
 		(pts
-			(xy 91.44 43.18) (xy 91.44 54.61)
+			(xy 38.1 71.12) (xy 38.1 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1aae2612-eda5-4b85-872f-5b654b1226ed")
+		(uuid "0ef43ef6-d834-4b07-82cb-49abbc9caf06")
 	)
 	(wire
 		(pts
@@ -859,6 +994,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 50.8) (xy 48.26 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fb48963-717c-42b9-8cf5-166207ccd1e5")
+	)
+	(wire
+		(pts
 			(xy 60.96 55.88) (xy 60.96 58.42)
 		)
 		(stroke
@@ -869,7 +1014,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 43.18) (xy 91.44 43.18)
+			(xy 73.66 43.18) (xy 114.3 43.18)
 		)
 		(stroke
 			(width 0)
@@ -879,17 +1024,17 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 48.26) (xy 114.3 48.26)
+			(xy 45.72 74.93) (xy 45.72 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "54e21a33-4ba2-4162-b6bc-e5c998b98730")
+		(uuid "47930eb5-bdb1-476d-a36c-6289589a68e9")
 	)
 	(wire
 		(pts
-			(xy 44.45 50.8) (xy 48.26 50.8)
+			(xy 30.48 74.93) (xy 38.1 74.93)
 		)
 		(stroke
 			(width 0)
@@ -929,7 +1074,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 48.26) (xy 82.55 48.26)
+			(xy 73.66 48.26) (xy 114.3 48.26)
 		)
 		(stroke
 			(width 0)
@@ -939,13 +1084,13 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 43.18) (xy 114.3 43.18)
+			(xy 38.1 66.04) (xy 38.1 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b9142e4d-9adb-41e8-b48b-b667954e78e1")
+		(uuid "a372e864-8a7d-4977-b4ec-72c415e92a55")
 	)
 	(wire
 		(pts
@@ -1052,7 +1197,7 @@
 	)
 	(hierarchical_label "CAN_SILENT"
 		(shape input)
-		(at 44.45 50.8 180)
+		(at 30.48 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1168,6 +1313,84 @@
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/f7ba43d8-1030-42ce-bf98-21451ac6ba72"
 					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 38.1 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2d19ba0f-9e14-4143-bbbf-34ab0293dc7d")
+		(property "Reference" "#PWR091"
+			(at 38.1 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 38.1 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 38.1 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 38.1 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4b355a3-08b7-4cbf-857d-dbf6b4bf7785")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785/f7ba43d8-1030-42ce-bf98-21451ac6ba72"
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -1639,6 +1862,88 @@
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/f7ba43d8-1030-42ce-bf98-21451ac6ba72"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 38.1 68.58 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dfc1d7e4-72d6-4fce-a22e-6033283c877a")
+		(property "Reference" "R45"
+			(at 35.56 67.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 35.56 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 38.1 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 38.1 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd04dc98-bec8-42bf-817a-5fa8fa23512f")
+		)
+		(pin "2"
+			(uuid "d47436ef-7201-476d-9dcb-112f65db6ed9")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785/f7ba43d8-1030-42ce-bf98-21451ac6ba72"
+					(reference "R45")
 					(unit 1)
 				)
 			)
