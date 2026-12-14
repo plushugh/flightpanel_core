@@ -713,12 +713,12 @@
           "show": false
         }
       ],
-      "filter_string": "53",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Value"
+      "sort_field": "Footprint"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -761,7 +761,7 @@
         "uuid": "a6f23677-477b-4d9d-8426-83edaec36785"
       }
     ],
-    "used_designators": "U1-7,D1-9,#PWR1-108,C1-59,F1,FB1,R1-49,#FLG1-7,J1-17,Q1,L1,Y1,JP1-2,SW1-2",
+    "used_designators": "U1-7,D1-9,#PWR1-110,C1-59,F1,FB1,R1-49,#FLG1-7,J1-19,Q1,L1,Y1,JP1-2,SW1-2,TP1-10,H1-4",
     "variants": []
   },
   "sheets": [

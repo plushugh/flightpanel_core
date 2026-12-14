@@ -587,7 +587,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x06"
+		(symbol "Connector_Generic_MountingPin:Conn_01x06_MountingPin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -607,14 +607,15 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x06"
-				(at 0 -10.16 0)
+			(property "Value" "Conn_01x06_MountingPin"
+				(at 1.27 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -639,7 +640,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connectable mounting pin connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -661,7 +662,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -672,7 +673,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x06_1_1"
+			(symbol "Conn_01x06_MountingPin_1_1"
 				(rectangle
 					(start -1.27 6.35)
 					(end 1.27 -8.89)
@@ -748,6 +749,26 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -9.652) (xy 1.016 -9.652)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Mounting"
+					(at 0 -9.271 0)
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
 					)
 				)
 				(pin passive line
@@ -851,6 +872,24 @@
 						)
 					)
 					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 90)
+					(length 3.048)
+					(name "MountPin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2313,6 +2352,10 @@
 	(no_connect
 		(at 99.06 85.09)
 		(uuid "3a8ddfd0-cb21-4d5a-b272-316a80cf8e6a")
+	)
+	(no_connect
+		(at 80.01 62.23)
+		(uuid "44e71f67-0b0f-428c-afa7-d293a53dfed7")
 	)
 	(no_connect
 		(at 102.87 81.28)
@@ -4101,6 +4144,102 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic_MountingPin:Conn_01x06_MountingPin")
+		(at 80.01 74.93 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4086d51e-8612-4370-b4b1-6bc4688892e9")
+		(property "Reference" "J19"
+			(at 77.47 74.5745 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ISP"
+			(at 77.47 72.0345 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_S6B-PH-SM4-TB_1x06-1MP_P2.00mm_Horizontal"
+			(at 80.01 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 80.01 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "3d339d38-a287-419b-a1ea-4071b1ed7dd1")
+		)
+		(pin "2"
+			(uuid "0394b726-c9de-4dd9-b2ae-c4bab0189140")
+		)
+		(pin "4"
+			(uuid "65ec0338-5d39-4ef1-af49-19d320bbbd5d")
+		)
+		(pin "1"
+			(uuid "e8ab9691-9b65-4b74-848b-45e0b3153c35")
+		)
+		(pin "5"
+			(uuid "0d98c531-5e98-43e0-b834-10184aec70c3")
+		)
+		(pin "MP"
+			(uuid "081be72b-9395-4e99-8122-b781faf4a852")
+		)
+		(pin "3"
+			(uuid "ea38173b-6a0f-4314-8fa1-2dde869a5a70")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785/212a86fb-00da-4894-8aa6-3b2796010975"
+					(reference "J19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_ARM_JTAG_SWD_10")
 		(at 71.12 124.46 0)
 		(unit 1)
@@ -4112,7 +4251,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41c773f9-5aff-45cc-b066-3376dde6c919")
-		(property "Reference" "J16"
+		(property "Reference" "J18"
 			(at 59.69 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4123,7 +4262,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_ARM_JTAG_SWD_10"
+		(property "Value" "ARM_SWD_10 SMD 2x5P 1.27"
 			(at 59.69 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4134,7 +4273,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD"
 			(at 71.12 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4167,7 +4306,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5155080"
+		(property "LCSC" "C2935458"
 			(at 71.12 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4211,7 +4350,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/212a86fb-00da-4894-8aa6-3b2796010975"
-					(reference "J16")
+					(reference "J18")
 					(unit 1)
 				)
 			)
@@ -6548,7 +6687,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d70d1b90-613c-42a9-8431-71ee9e6f6e9c")
-		(property "Reference" "J15"
+		(property "Reference" "J17"
 			(at 59.69 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6624,7 +6763,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/212a86fb-00da-4894-8aa6-3b2796010975"
-					(reference "J15")
+					(reference "J17")
 					(unit 1)
 				)
 			)
@@ -6993,98 +7132,6 @@
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/212a86fb-00da-4894-8aa6-3b2796010975"
 					(reference "#PWR079")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x06")
-		(at 80.01 74.93 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f17444a6-7c76-419d-a000-57803a3ff7b1")
-		(property "Reference" "J17"
-			(at 80.01 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ISP"
-			(at 80.01 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 80.01 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "f8a97e39-1c8b-4197-ab65-15b8d413854d")
-		)
-		(pin "3"
-			(uuid "47e13761-a6cc-48a2-9270-7557ce811316")
-		)
-		(pin "4"
-			(uuid "5e08e3bf-38da-448a-a998-bbe27e7c6630")
-		)
-		(pin "1"
-			(uuid "62bf661e-fcc8-4949-8720-ff64c941973a")
-		)
-		(pin "2"
-			(uuid "5a0c0559-57d0-4fcd-a47a-831ebd30db05")
-		)
-		(pin "6"
-			(uuid "c93da2bf-fcf3-4f01-b371-13de973dc8a9")
-		)
-		(instances
-			(project "flightpanel_core"
-				(path "/a6f23677-477b-4d9d-8426-83edaec36785/212a86fb-00da-4894-8aa6-3b2796010975"
-					(reference "J17")
 					(unit 1)
 				)
 			)

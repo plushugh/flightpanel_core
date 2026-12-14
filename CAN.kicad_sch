@@ -5,6 +5,129 @@
 	(uuid "eaee63b1-72f7-47c1-bc3d-f6db65b9d538")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -957,14 +1080,32 @@
 		(uuid "2e447e84-41bc-43f6-8a60-978f53e70ebd")
 	)
 	(junction
+		(at 87.63 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "332b3c6e-f031-4b5b-9569-f3916498b6eb")
+	)
+	(junction
 		(at 26.67 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "589a09f7-9c2b-4606-94f0-ef4342168c52")
 	)
+	(junction
+		(at 41.91 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3348899-929b-4a8e-9ad0-e5191f49d356")
+	)
+	(junction
+		(at 87.63 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f01a637b-a4d5-4fe7-97da-f222295253b1")
+	)
 	(wire
 		(pts
-			(xy 38.1 74.93) (xy 45.72 74.93)
+			(xy 38.1 74.93) (xy 41.91 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1014,7 +1155,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 43.18) (xy 114.3 43.18)
+			(xy 73.66 43.18) (xy 87.63 43.18)
 		)
 		(stroke
 			(width 0)
@@ -1054,6 +1195,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 48.26) (xy 114.3 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d313442-66f1-4ee7-8bab-84282e03f1b7")
+	)
+	(wire
+		(pts
 			(xy 53.34 29.21) (xy 53.34 30.48)
 		)
 		(stroke
@@ -1061,6 +1212,16 @@
 			(type default)
 		)
 		(uuid "7902112a-446a-40d9-850d-950c04dd1972")
+	)
+	(wire
+		(pts
+			(xy 87.63 43.18) (xy 114.3 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82a3032f-4cab-4606-88b7-6f45db66837a")
 	)
 	(wire
 		(pts
@@ -1074,7 +1235,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 48.26) (xy 114.3 48.26)
+			(xy 73.66 48.26) (xy 87.63 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1121,6 +1282,16 @@
 			(type default)
 		)
 		(uuid "e0b1d43f-b4dc-4a65-b0f4-14776e26bf6c")
+	)
+	(wire
+		(pts
+			(xy 41.91 74.93) (xy 45.72 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0d68014-1c97-4b10-a883-d433848d3298")
 	)
 	(wire
 		(pts
@@ -1812,6 +1983,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 87.63 48.26 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7b3fcc31-70db-4ce6-93a7-40e7ecd40b20")
+		(property "Reference" "TP4"
+			(at 90.17 52.8321 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_CANL"
+			(at 90.17 50.2921 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 92.71 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 87.63 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1cd0070b-d255-4a6a-a433-edf6d8ce99b4")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785/f7ba43d8-1030-42ce-bf98-21451ac6ba72"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 60.96 58.42 0)
 		(unit 1)
@@ -1884,6 +2134,85 @@
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/f7ba43d8-1030-42ce-bf98-21451ac6ba72"
 					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 87.63 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d049a2c0-4df6-4eae-815f-b3f2f596f706")
+		(property "Reference" "TP3"
+			(at 90.17 38.6079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_CANH"
+			(at 90.17 41.1479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 92.71 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 87.63 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "863f461c-678d-4704-873b-8a971cef1e05")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785/f7ba43d8-1030-42ce-bf98-21451ac6ba72"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -2069,6 +2398,85 @@
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/f7ba43d8-1030-42ce-bf98-21451ac6ba72"
 					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 41.91 74.93 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffdb6cb2-2f16-486e-af0c-65ee15adfbb6")
+		(property "Reference" "TP2"
+			(at 44.45 76.9619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP_CAN_SILENT"
+			(at 44.45 79.5019 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 36.83 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 41.91 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9dfc6a56-70f9-4a4c-80e6-80e5c52355cf")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785/f7ba43d8-1030-42ce-bf98-21451ac6ba72"
+					(reference "TP2")
 					(unit 1)
 				)
 			)

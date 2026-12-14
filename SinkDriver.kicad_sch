@@ -1302,7 +1302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cba1c37-08e0-4b8e-876f-00a6d79f72dc")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR0109"
 			(at 71.12 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1362,7 +1362,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/899b03ec-8e6f-430b-8e55-454e418cfca4"
-					(reference "#PWR0108")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -1380,7 +1380,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9424ac23-235b-4817-9419-7d59470cc431")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0107"
 			(at 59.69 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -1440,7 +1440,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/899b03ec-8e6f-430b-8e55-454e418cfca4"
-					(reference "#PWR0106")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -1551,7 +1551,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e19fe7b7-6faf-41fd-9fc8-f93a94bc92da")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR0108"
 			(at 71.12 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -1611,7 +1611,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785/899b03ec-8e6f-430b-8e55-454e418cfca4"
-					(reference "#PWR0107")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)

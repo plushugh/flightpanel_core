@@ -221,6 +221,251 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
@@ -4339,6 +4584,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:NUP2105L"
 			(pin_names
 				(hide yes)
@@ -5142,7 +5510,7 @@
 	)
 	(text_box "Shield connected via casing\none point ground at host node"
 		(exclude_from_sim no)
-		(at 288.29 388.2024 0)
+		(at 269.24 388.2024 0)
 		(size 33.02 6.7676)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -5165,6 +5533,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "02934864-f9fe-4abe-af43-471227fa4d5e")
+	)
+	(junction
+		(at 285.75 368.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "031fa6ff-251d-4b9f-9588-6aab217614db")
 	)
 	(junction
 		(at 445.77 217.17)
@@ -5275,6 +5649,12 @@
 		(uuid "458379e7-3d39-4f34-8308-4b31335811b1")
 	)
 	(junction
+		(at 415.29 363.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47d4ada6-5883-42d6-9f3f-85531b78f211")
+	)
+	(junction
 		(at 386.08 259.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5291,6 +5671,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "54814afe-020f-4284-9271-03b245c8d303")
+	)
+	(junction
+		(at 288.29 365.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b4cf2d4-3ca5-4f53-b22c-0baea4071f79")
 	)
 	(junction
 		(at 309.88 182.88)
@@ -5383,6 +5769,12 @@
 		(uuid "7b6f6a14-5473-404a-88ab-8556ad03bd57")
 	)
 	(junction
+		(at 417.83 365.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7cb6e3c9-0c5e-4690-8cab-3885e06bf340")
+	)
+	(junction
 		(at 386.08 276.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5423,6 +5815,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94fe685b-270b-41a3-9553-1aa55439b1ef")
+	)
+	(junction
+		(at 422.91 370.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96e77252-1913-451a-9a4e-c70289e53a99")
 	)
 	(junction
 		(at 445.77 234.95)
@@ -5521,6 +5919,12 @@
 		(uuid "c907d18d-ef5b-4b42-b32c-3adfdd841a5c")
 	)
 	(junction
+		(at 283.21 370.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "caeb9abd-c706-4fa7-820b-e45ee10c9a85")
+	)
+	(junction
 		(at 445.77 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5543,6 +5947,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d6d70811-1c7b-45ae-9de0-51180923cb21")
+	)
+	(junction
+		(at 420.37 368.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6e12bdd-f0f7-494f-9bb8-259e85f13b8f")
 	)
 	(junction
 		(at 361.95 99.06)
@@ -5593,6 +6003,12 @@
 		(uuid "e3a5fe24-04dc-423f-9459-7d0db6142005")
 	)
 	(junction
+		(at 290.83 363.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6b6c644-ba24-4bbd-a0fd-392a735189d1")
+	)
+	(junction
 		(at 386.08 223.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5621,6 +6037,22 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff12a94a-71bc-4fb5-af83-a351fda5278d")
+	)
+	(no_connect
+		(at 478.79 347.98)
+		(uuid "9a974eee-d525-4907-a003-bb13d7afbd60")
+	)
+	(no_connect
+		(at 496.57 347.98)
+		(uuid "a45c3c06-60bb-4cd3-9e5c-be107368f7d9")
+	)
+	(no_connect
+		(at 487.68 347.98)
+		(uuid "cb60eeb8-04df-4366-ad6c-2aeb96977558")
+	)
+	(no_connect
+		(at 505.46 347.98)
+		(uuid "eacf2b08-a748-412a-a503-6ef65a98e5c5")
 	)
 	(wire
 		(pts
@@ -5661,6 +6093,16 @@
 			(type default)
 		)
 		(uuid "045b3889-956c-4fa8-b8ff-6f72db804f70")
+	)
+	(wire
+		(pts
+			(xy 285.75 368.3) (xy 354.33 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04673a49-8ba4-4641-98a5-5536d53b5eea")
 	)
 	(wire
 		(pts
@@ -5794,7 +6236,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 365.76) (xy 314.96 365.76)
+			(xy 278.13 365.76) (xy 288.29 365.76)
 		)
 		(stroke
 			(width 0)
@@ -6084,6 +6526,16 @@
 	)
 	(wire
 		(pts
+			(xy 285.75 346.71) (xy 278.13 346.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "254713c1-ae7c-42c0-9ec8-695362052c42")
+	)
+	(wire
+		(pts
 			(xy 410.21 232.41) (xy 427.99 232.41)
 		)
 		(stroke
@@ -6144,6 +6596,16 @@
 	)
 	(wire
 		(pts
+			(xy 425.45 354.33) (xy 425.45 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29cae3e6-019d-4c23-9f68-5259c1ed3031")
+	)
+	(wire
+		(pts
 			(xy 434.34 378.46) (xy 434.34 375.92)
 		)
 		(stroke
@@ -6184,6 +6646,16 @@
 	)
 	(wire
 		(pts
+			(xy 429.26 350.52) (xy 425.45 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d20f294-5b76-4872-84a4-bcc5ee15ee7c")
+	)
+	(wire
+		(pts
 			(xy 365.76 232.41) (xy 365.76 295.91)
 		)
 		(stroke
@@ -6191,6 +6663,26 @@
 			(type default)
 		)
 		(uuid "2d407bda-485d-4a4e-a84e-5f745511ef5c")
+	)
+	(wire
+		(pts
+			(xy 280.67 354.33) (xy 280.67 351.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d73ebf4-871d-4daa-8049-dce2882b856e")
+	)
+	(wire
+		(pts
+			(xy 425.45 354.33) (xy 445.77 354.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8ff3de-b58d-4338-8cea-a23cbc6db4fc")
 	)
 	(wire
 		(pts
@@ -6211,6 +6703,16 @@
 			(type default)
 		)
 		(uuid "302ad332-7587-4d3e-b33f-4f1f2d6b9832")
+	)
+	(wire
+		(pts
+			(xy 290.83 363.22) (xy 318.77 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3055526f-a7ec-49ba-858a-447c6c0e1855")
 	)
 	(wire
 		(pts
@@ -6444,6 +6946,16 @@
 	)
 	(wire
 		(pts
+			(xy 278.13 341.63) (xy 290.83 341.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40314654-9366-429a-b453-d595a4156017")
+	)
+	(wire
+		(pts
 			(xy 214.63 198.12) (xy 242.57 198.12)
 		)
 		(stroke
@@ -6464,7 +6976,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 370.84) (xy 349.25 370.84)
+			(xy 278.13 370.84) (xy 283.21 370.84)
 		)
 		(stroke
 			(width 0)
@@ -6474,13 +6986,23 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 379.73) (xy 294.64 379.73)
+			(xy 273.05 379.73) (xy 275.59 379.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "44874e9e-7c1a-469d-931b-a8627962c89b")
+	)
+	(wire
+		(pts
+			(xy 288.29 344.17) (xy 288.29 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44e8e4ba-c31e-4d69-822f-8f9c1c1221d4")
 	)
 	(wire
 		(pts
@@ -6504,13 +7026,23 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 368.3) (xy 354.33 368.3)
+			(xy 278.13 368.3) (xy 285.75 368.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "46ed670e-c429-4928-8026-c8f0a7833c10")
+	)
+	(wire
+		(pts
+			(xy 417.83 342.9) (xy 429.26 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4771b922-74c9-4050-87b9-46ac80ad6234")
 	)
 	(wire
 		(pts
@@ -6724,6 +7256,26 @@
 	)
 	(wire
 		(pts
+			(xy 420.37 368.3) (xy 429.26 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "562fa456-53da-4bc4-a57f-bc92e5247b50")
+	)
+	(wire
+		(pts
+			(xy 429.26 345.44) (xy 420.37 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5653bbd9-8efd-4983-a952-726e12c1463c")
+	)
+	(wire
+		(pts
 			(xy 109.22 284.48) (xy 125.73 284.48)
 		)
 		(stroke
@@ -6781,6 +7333,16 @@
 			(type default)
 		)
 		(uuid "5bf2d705-2f9e-4ff0-9955-eae04747667e")
+	)
+	(wire
+		(pts
+			(xy 255.27 354.33) (xy 280.67 354.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bf76649-422d-4d19-a982-fcf04285f9f4")
 	)
 	(wire
 		(pts
@@ -7054,6 +7616,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 341.63) (xy 290.83 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a558dfe-abfb-4d78-81e1-04ab82eb8cc8")
+	)
+	(wire
+		(pts
 			(xy 259.08 62.23) (xy 261.62 62.23)
 		)
 		(stroke
@@ -7174,7 +7746,7 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 365.76) (xy 429.26 365.76)
+			(xy 339.09 365.76) (xy 417.83 365.76)
 		)
 		(stroke
 			(width 0)
@@ -7214,7 +7786,7 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 370.84) (xy 429.26 370.84)
+			(xy 360.68 370.84) (xy 422.91 370.84)
 		)
 		(stroke
 			(width 0)
@@ -7231,6 +7803,16 @@
 			(type default)
 		)
 		(uuid "79f7a9f8-dc82-4efb-b0ea-a2cc3d77bc1d")
+	)
+	(wire
+		(pts
+			(xy 417.83 365.76) (xy 429.26 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2043a1-d4a6-4ef3-94dd-f938e3663f83")
 	)
 	(wire
 		(pts
@@ -7261,6 +7843,16 @@
 			(type default)
 		)
 		(uuid "7ccfb73e-5fb6-4996-9134-3d59305cbbdb")
+	)
+	(wire
+		(pts
+			(xy 417.83 365.76) (xy 417.83 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e964706-0366-4b33-b9b9-3a268716779a")
 	)
 	(wire
 		(pts
@@ -7444,6 +8036,26 @@
 	)
 	(wire
 		(pts
+			(xy 422.91 347.98) (xy 422.91 370.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92b69ea5-54e5-4681-968f-e23ba68178ce")
+	)
+	(wire
+		(pts
+			(xy 288.29 365.76) (xy 314.96 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "943a7ce1-d8f7-4267-b5ca-5a30275d45a2")
+	)
+	(wire
+		(pts
 			(xy 383.54 294.64) (xy 386.08 294.64)
 		)
 		(stroke
@@ -7554,6 +8166,16 @@
 	)
 	(wire
 		(pts
+			(xy 278.13 344.17) (xy 288.29 344.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "988c807c-edda-48bc-8b3b-98e71ef57c72")
+	)
+	(wire
+		(pts
 			(xy 295.91 180.34) (xy 295.91 184.15)
 		)
 		(stroke
@@ -7581,6 +8203,26 @@
 			(type default)
 		)
 		(uuid "9b3f784c-fe2b-44b0-b23f-b49b94508ad1")
+	)
+	(wire
+		(pts
+			(xy 280.67 351.79) (xy 278.13 351.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4f577c-2612-49b4-9622-5601dc41c76d")
+	)
+	(wire
+		(pts
+			(xy 278.13 349.25) (xy 283.21 349.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b859420-b381-4be1-9a31-ecac1a2008b5")
 	)
 	(wire
 		(pts
@@ -7641,6 +8283,16 @@
 			(type default)
 		)
 		(uuid "a00b9021-150b-461c-8f59-b8f939149a48")
+	)
+	(wire
+		(pts
+			(xy 283.21 370.84) (xy 349.25 370.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a04e3b65-12cb-4b37-ac5e-806ef6a992ba")
 	)
 	(wire
 		(pts
@@ -7724,7 +8376,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 363.22) (xy 318.77 363.22)
+			(xy 278.13 363.22) (xy 290.83 363.22)
 		)
 		(stroke
 			(width 0)
@@ -7914,6 +8566,16 @@
 	)
 	(wire
 		(pts
+			(xy 429.26 347.98) (xy 422.91 347.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b44679fe-f22b-41ea-8796-aa2a6e89d55f")
+	)
+	(wire
+		(pts
 			(xy 383.54 223.52) (xy 386.08 223.52)
 		)
 		(stroke
@@ -8044,7 +8706,17 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 363.22) (xy 429.26 363.22)
+			(xy 429.26 340.36) (xy 415.29 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc36926f-b182-478b-837f-ec548bf250aa")
+	)
+	(wire
+		(pts
+			(xy 318.77 363.22) (xy 415.29 363.22)
 		)
 		(stroke
 			(width 0)
@@ -8071,6 +8743,16 @@
 			(type default)
 		)
 		(uuid "bdf0c088-a7dc-4f74-820b-42efb4596424")
+	)
+	(wire
+		(pts
+			(xy 415.29 340.36) (xy 415.29 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be081756-1aba-4a4f-a985-aec979a50ee5")
 	)
 	(wire
 		(pts
@@ -8174,6 +8856,16 @@
 	)
 	(wire
 		(pts
+			(xy 283.21 349.25) (xy 283.21 370.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c541ce21-2895-4b6f-9351-8363998421d2")
+	)
+	(wire
+		(pts
 			(xy 445.77 237.49) (xy 445.77 240.03)
 		)
 		(stroke
@@ -8264,6 +8956,26 @@
 	)
 	(wire
 		(pts
+			(xy 415.29 363.22) (xy 429.26 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce1e8479-cab1-499f-a261-2d6c740a651d")
+	)
+	(wire
+		(pts
+			(xy 422.91 370.84) (xy 429.26 370.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf0ff235-b675-4b5f-b667-bdf30d46a6d9")
+	)
+	(wire
+		(pts
 			(xy 375.92 392.43) (xy 375.92 393.7)
 		)
 		(stroke
@@ -8344,7 +9056,7 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 368.3) (xy 429.26 368.3)
+			(xy 369.57 368.3) (xy 420.37 368.3)
 		)
 		(stroke
 			(width 0)
@@ -8424,7 +9136,17 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 381) (xy 302.26 379.73)
+			(xy 420.37 345.44) (xy 420.37 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daec7507-9f96-4d72-a0f3-fadd1833856a")
+	)
+	(wire
+		(pts
+			(xy 283.21 381) (xy 283.21 379.73)
 		)
 		(stroke
 			(width 0)
@@ -8474,7 +9196,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 379.73) (xy 299.72 379.73)
+			(xy 283.21 379.73) (xy 280.67 379.73)
 		)
 		(stroke
 			(width 0)
@@ -8494,7 +9216,7 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 375.92) (xy 292.1 379.73)
+			(xy 273.05 375.92) (xy 273.05 379.73)
 		)
 		(stroke
 			(width 0)
@@ -8844,6 +9566,16 @@
 	)
 	(wire
 		(pts
+			(xy 285.75 368.3) (xy 285.75 346.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6d6df1e-f12a-4e7d-a854-be78c8780720")
+	)
+	(wire
+		(pts
 			(xy 378.46 303.53) (xy 375.92 303.53)
 		)
 		(stroke
@@ -9013,7 +9745,7 @@
 		(uuid "462aae59-953f-421b-8b82-0bf933a5bc9b")
 	)
 	(label "BUS_SH"
-		(at 292.1 378.46 180)
+		(at 273.05 378.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9021,6 +9753,16 @@
 			(justify right bottom)
 		)
 		(uuid "899212a5-a877-436d-9647-8f8e481f7446")
+	)
+	(label "BUS_SH"
+		(at 255.27 354.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b55aed52-dbfd-4fba-a795-a265ca2f6674")
 	)
 	(label "BUS_CANL"
 		(at 311.15 368.3 180)
@@ -9032,9 +9774,19 @@
 		)
 		(uuid "c0b07db6-3ac1-4a6f-911b-ce665bfb793a")
 	)
+	(label "BUS_SH"
+		(at 445.77 354.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d907622f-e44d-4acd-b83e-584d9e109aa1")
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 302.26 381 0)
+		(at 283.21 381 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9044,8 +9796,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0138cd23-7bb8-4392-93ac-ccc435268d0f")
-		(property "Reference" "#PWR011"
-			(at 302.26 387.35 0)
+		(property "Reference" "#PWR07"
+			(at 283.21 387.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9056,7 +9808,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 302.26 386.08 0)
+			(at 283.21 386.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9066,7 +9818,7 @@
 			)
 		)
 		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
-			(at 302.26 381 0)
+			(at 283.21 381 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9077,7 +9829,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 302.26 381 0)
+			(at 283.21 381 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9088,7 +9840,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 302.26 381 0)
+			(at 283.21 381 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9104,7 +9856,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR011")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -9272,13 +10024,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05d98cee-1ea8-4b81-8aaf-8f2a62e10eb7")
-		(property "Reference" "J7"
+		(property "Reference" "J8"
 			(at 320.04 181.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9300,7 +10052,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x11_P2.54mm_D1.1mm"
 			(at 317.5 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9369,7 +10121,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J7")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -9448,6 +10200,97 @@
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
 					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 434.34 345.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "16005100-6da9-4dee-8489-7af21e5d7b38")
+		(property "Reference" "J12"
+			(at 436.88 344.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BUS_OUT_ALT"
+			(at 436.88 346.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "plushughlib:SolderWire_1x05_P2.54mm_D1.1mm"
+			(at 434.34 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 434.34 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 434.34 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ccd4b5f3-7762-43ca-92ad-50c706114f82")
+		)
+		(pin "2"
+			(uuid "797cba68-581f-47e6-b898-61f8ec7530e4")
+		)
+		(pin "1"
+			(uuid "cbe5b734-6824-4bb7-acd9-0b28793eb77e")
+		)
+		(pin "3"
+			(uuid "0e0b9961-1eb3-4226-bf2a-028d07fbc942")
+		)
+		(pin "4"
+			(uuid "54293a83-a3c1-4436-8bf3-3b04f4486449")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -9630,7 +10473,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -9658,7 +10501,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x23_P2.54mm_D1.1mm"
 			(at 247.65 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9958,13 +10801,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "224e61f4-4cdc-44a5-abb7-906ddee21e47")
-		(property "Reference" "J9"
+		(property "Reference" "J10"
 			(at 372.11 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9986,7 +10829,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x14_P2.54mm_D1.1mm"
 			(at 369.57 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10064,7 +10907,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J9")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -10076,13 +10919,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2373e630-98a0-4ba7-a9ac-afc12f4ceaf5")
-		(property "Reference" "J12"
+		(property "Reference" "J14"
 			(at 453.39 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10093,7 +10936,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ANALOG_3V3"
+		(property "Value" "ANALOG_VREF"
 			(at 453.39 231.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10104,7 +10947,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x13_P2.54mm_D1.1mm"
 			(at 450.85 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -10179,7 +11022,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J12")
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -10187,7 +11030,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 297.18 379.73 90)
+		(at 278.13 379.73 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10198,8 +11041,8 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "27990a48-bd48-4597-91f5-39626adb7eab")
-		(property "Reference" "R5"
-			(at 297.18 374.65 90)
+		(property "Reference" "R1"
+			(at 278.13 374.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10209,7 +11052,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 297.18 377.19 90)
+			(at 278.13 377.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10219,7 +11062,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 297.18 379.73 0)
+			(at 278.13 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10230,7 +11073,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 379.73 0)
+			(at 278.13 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10241,7 +11084,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 297.18 379.73 0)
+			(at 278.13 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10252,7 +11095,7 @@
 			)
 		)
 		(property "LCSC" "C17168"
-			(at 297.18 379.73 90)
+			(at 278.13 379.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10271,7 +11114,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R5")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -10365,7 +11208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e2934b4-b9b1-4079-9220-882a0fa57655")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR09"
 			(at 285.75 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -10425,7 +11268,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR08")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -10442,7 +11285,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f2a5f13-d39e-4ec6-8b05-9640850f8b94")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 280.67 203.962 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10515,7 +11358,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -10860,18 +11703,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 273.05 346.71 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ea2d5b2-7fbb-447c-a034-08b9b2b3e763")
+		(property "Reference" "J5"
+			(at 270.51 345.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BUS_IN_ALT"
+			(at 270.51 347.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "plushughlib:SolderWire_1x05_P2.54mm_D1.1mm"
+			(at 273.05 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 273.05 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "5da9e373-4a13-490e-9f31-a6a914880df7")
+		)
+		(pin "2"
+			(uuid "8e4635b6-38d7-4ff5-ba50-867de994f70c")
+		)
+		(pin "1"
+			(uuid "21fa60d1-f4d4-4804-b87c-fef405564025")
+		)
+		(pin "3"
+			(uuid "4bd781ef-7e2d-4983-876c-2331eb62cfaf")
+		)
+		(pin "4"
+			(uuid "c2fc316a-72af-42c6-bcf8-b39b7b34002a")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 326.39 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "404b7710-d3d9-44ed-b7de-1e3d03ff7acb")
-		(property "Reference" "J8"
+		(property "Reference" "J9"
 			(at 328.93 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10893,7 +11827,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x06_P2.54mm_D1.1mm"
 			(at 326.39 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10947,7 +11881,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J8")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -10955,7 +11889,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic_Shielded:Conn_01x04_Shielded")
-		(at 292.1 365.76 0)
+		(at 273.05 365.76 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10967,7 +11901,7 @@
 		(fields_autoplaced yes)
 		(uuid "42d4a21a-8d3c-48dc-9613-65a6f8d8ee9a")
 		(property "Reference" "J6"
-			(at 292.1 356.87 0)
+			(at 273.05 356.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10977,7 +11911,7 @@
 			)
 		)
 		(property "Value" "BUS_IN"
-			(at 292.1 359.41 0)
+			(at 273.05 359.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10986,8 +11920,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 292.1 365.76 0)
+		(property "Footprint" "plushughlib:M8_A4_Male_RA_PCB_STA_M8-P4A-GPL-M8-JD"
+			(at 273.05 365.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10998,7 +11932,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 292.1 365.76 0)
+			(at 273.05 365.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11009,7 +11943,7 @@
 			)
 		)
 		(property "Description" "Generic shielded connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 292.1 365.76 0)
+			(at 273.05 365.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11395,7 +12329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4defbe8e-2d16-4479-9cb7-48e35ce7ed72")
-		(property "Reference" "J11"
+		(property "Reference" "J13"
 			(at 434.34 356.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11415,7 +12349,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:M8_A4_Male_RA_PCB_STA_M8-P4A-GPL-M8-JD"
 			(at 434.34 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -11466,7 +12400,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J11")
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -12668,13 +13602,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82a37ba0-c745-44ae-a1dc-8a3349b62926")
-		(property "Reference" "J10"
+		(property "Reference" "J11"
 			(at 435.61 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12696,7 +13630,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x13_P2.54mm_D1.1mm"
 			(at 433.07 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -12771,7 +13705,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J10")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -12862,6 +13796,85 @@
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 496.57 345.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "84bc9af1-1512-4de5-88d7-05e8dbd81ed9")
+		(property "Reference" "H3"
+			(at 499.11 342.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 499.11 345.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 496.57 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 496.57 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 496.57 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a69e404e-3f04-4334-aa8b-a640790aa0f3")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -13504,7 +14517,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13532,7 +14545,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x04_P2.54mm_D1.1mm"
 			(at 266.7 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -13592,7 +14605,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13620,7 +14633,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x08_P2.54mm_D1.1mm"
 			(at 247.65 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -13782,7 +14795,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13810,7 +14823,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x18_P2.54mm_D1.1mm"
 			(at 247.65 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -13940,7 +14953,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 369.57 381 0)
 			(hide yes)
 			(show_name no)
@@ -14427,7 +15440,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7af4dbd-24b1-4bb3-bcee-897934e2b691")
-		(property "Reference" "R1"
+		(property "Reference" "R2"
 			(at 280.67 177.292 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14500,7 +15513,86 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R1")
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 478.79 345.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a841819f-5932-40ef-af28-fdc6052ac067")
+		(property "Reference" "H1"
+			(at 481.33 342.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 481.33 345.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 478.79 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 478.79 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 478.79 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d418d4d-7735-4ac0-84d1-b7cafba29204")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -14591,6 +15683,85 @@
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 487.68 345.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aaabbde8-c475-4368-9ea8-b224a3bfece7")
+		(property "Reference" "H2"
+			(at 490.22 342.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 490.22 345.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 487.68 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 487.68 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 487.68 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b5f9169-dc45-4cb9-9080-229f0c47adf7")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -14956,7 +16127,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 360.68 381 0)
 			(hide yes)
 			(show_name no)
@@ -15950,13 +17121,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5271d1c-75fa-409a-85d8-10d13a903cb8")
-		(property "Reference" "J5"
+		(property "Reference" "J7"
 			(at 288.29 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15978,7 +17149,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x04_P2.54mm_D1.1mm"
 			(at 285.75 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -16026,7 +17197,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J5")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -16123,6 +17294,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 505.46 345.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dda0b8ad-142a-4da9-867a-e8e95c85805f")
+		(property "Reference" "H4"
+			(at 508 342.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 508 345.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 505.46 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 505.46 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 505.46 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8368c74f-ef50-4ff8-96a8-1aaa6b256acc")
+		)
+		(instances
+			(project "flightpanel_core"
+				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 372.11 351.79 0)
 		(unit 1)
@@ -16212,7 +17462,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecabfb59-f695-440c-9cc3-b3fa7bdfae7f")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 280.67 195.072 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16285,7 +17535,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -16302,7 +17552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee2f5efe-7742-474f-a7fc-29f7280e5c52")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR010"
 			(at 285.75 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -16362,7 +17612,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR09")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -16457,7 +17707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1e3b593-bbc6-4001-8188-04caccb63648")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR011"
 			(at 285.75 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -16517,7 +17767,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -16529,13 +17779,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f736e819-150a-446b-a7c6-3389b150efd0")
-		(property "Reference" "J13"
+		(property "Reference" "J15"
 			(at 474.98 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16557,7 +17807,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "plushughlib:SolderWire_1x13_P2.54mm_D1.1mm"
 			(at 472.44 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -16632,7 +17882,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "J13")
+					(reference "J15")
 					(unit 1)
 				)
 			)
@@ -16649,7 +17899,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7e0efaf-ea45-4d3d-9fd3-aa3385bdca18")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR08"
 			(at 285.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -16709,7 +17959,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "#PWR07")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -16803,7 +18053,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f96761d1-945e-44fc-8f2f-3fb8f7734f58")
-		(property "Reference" "R2"
+		(property "Reference" "R3"
 			(at 280.67 186.182 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16876,7 +18126,7 @@
 		(instances
 			(project "flightpanel_core"
 				(path "/a6f23677-477b-4d9d-8426-83edaec36785"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
