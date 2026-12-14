@@ -4209,6 +4209,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C265405"
+			(at 80.01 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "3d339d38-a287-419b-a1ea-4071b1ed7dd1")
 		)

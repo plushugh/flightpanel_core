@@ -9473,7 +9473,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47u 35V"
+		(property "Value" "47u 50V"
 			(at 97.79 32.1309 0)
 			(show_name no)
 			(do_not_autoplace no)

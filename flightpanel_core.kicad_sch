@@ -11953,6 +11953,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C19108968"
+			(at 273.05 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5a38a1bf-bb7d-40b8-bf08-fd7d8b3c1d06")
 		)
@@ -12372,6 +12383,17 @@
 			)
 		)
 		(property "Description" "Generic shielded connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 434.34 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19108968"
 			(at 434.34 365.76 0)
 			(hide yes)
 			(show_name no)
